@@ -1,6 +1,6 @@
 // Name: Agboku Patience
 // Student ID: 22481920
-// Question 1: Inheritance
+// Question 2: Inheritance
 
 public class Vehicle {
     private final String registrationNumber;

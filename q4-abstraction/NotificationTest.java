@@ -36,7 +36,7 @@ public class NotificationTest {
         System.out.println();
 
         System.out.println("SCHEDULED NOTIFICATIONS");
-        
+
         System.out.println("--------------------------------");
 
         service.scheduleAll("2026-12-28 09:00");
